@@ -1,0 +1,6 @@
+{
+  "name": "Somaliland Weather",
+  "description": "Somaliland Weather Intelligence platform for regional forecasts, climate monitoring, and bulletins.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
